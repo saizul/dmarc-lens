@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<!doctype feedback [ <!entity xxe SYSTEM "file:///etc/passwd"> ]>
+<feedback><report_metadata><org_name>&xxe;</org_name><report_id>y</report_id></report_metadata>
+<policy_published><domain>example.com</domain></policy_published></feedback>

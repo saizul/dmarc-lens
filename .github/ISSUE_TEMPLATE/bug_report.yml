@@ -1,0 +1,38 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. dmarc-lens reports/ --format html -o out.html
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `dmarc-lens --version`
+    validations:
+      required: true
+  - type: input
+    id: reporter
+    attributes:
+      label: Report sender
+      description: Which organisation sent the report that fails (Google, Microsoft, Yahoo, ...)
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output or a redacted report
+      description: Replace your real domain, IP addresses and email addresses before pasting.
+      render: text

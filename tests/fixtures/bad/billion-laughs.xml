@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<!DOCTYPE lolz [
+  <!ENTITY lol "lol">
+  <!ENTITY lol2 "&lol;&lol;&lol;&lol;&lol;&lol;&lol;&lol;&lol;&lol;">
+  <!ENTITY lol3 "&lol2;&lol2;&lol2;&lol2;&lol2;&lol2;&lol2;&lol2;&lol2;&lol2;">
+]>
+<feedback><report_metadata><org_name>&lol3;</org_name><report_id>x</report_id></report_metadata>
+<policy_published><domain>example.com</domain></policy_published></feedback>
